@@ -10,8 +10,8 @@
   "publishedAt": "2026-12-25T16:05:00+08:00",
   "downloadUrl": "https://github.com/aicoderxw/acnavicat-releases/releases/download/v0.1.0/ACNavicat_0.1.0_x64.exe",
   "releaseUrl": "https://github.com/aicoderxw/acnavicat-releases/releases/tag/v0.1.0",
-  "size": 48074752,
-  "sha256": "eeb88dfd7810e4b22622fce0f3d62bfb99b3639356d5a9695e3d6bed3dc9b02b",
+  "size": 48078336,
+  "sha256": "7d17653cbdeb78b2ac78efa11bf40bc315dfade96d0fac706ae8d4f4bea2003e",
   "assets": [
     {
       "name": "ACNavicat_0.1.0_x64.exe",
