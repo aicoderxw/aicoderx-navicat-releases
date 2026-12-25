@@ -7,16 +7,16 @@
     "表数据与查询结果直接编辑、新建数据库/数据表、可视化编辑表结构",
     "CSV/JSON/SQL 导出、脚本导入、查询历史、应用内检查更新"
   ],
-  "publishedAt": "2026-12-25T16:00:00+08:00",
+  "publishedAt": "2026-12-25T16:05:00+08:00",
   "downloadUrl": "https://github.com/aicoderxw/acnavicat-releases/releases/download/v0.1.0/ACNavicat_0.1.0_x64.exe",
   "releaseUrl": "https://github.com/aicoderxw/acnavicat-releases/releases/tag/v0.1.0",
-  "size": 48074240,
-  "sha256": "9ebe41d1c3b26ef1db3cc582186192296055f0aa823388773d858696bb9abcc5",
+  "size": 48074752,
+  "sha256": "eeb88dfd7810e4b22622fce0f3d62bfb99b3639356d5a9695e3d6bed3dc9b02b",
   "assets": [
     {
       "name": "ACNavicat_0.1.0_x64.exe",
       "url": "https://github.com/aicoderxw/acnavicat-releases/releases/download/v0.1.0/ACNavicat_0.1.0_x64.exe",
-      "size": 48074240
+      "size": 48074752
     }
   ]
 }
