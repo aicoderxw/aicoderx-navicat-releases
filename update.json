@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "version": "0.1.0",
+  "notes": [
+    "ACNavicat 首个公开版本（Windows x64 独立可执行文件）",
+    "连接管理（SSH 隧道 / SSL/TLS）、对象树、SQL 编辑器与智能提示",
+    "表数据与查询结果直接编辑、新建数据库/数据表、可视化编辑表结构",
+    "CSV/JSON/SQL 导出、脚本导入、查询历史、应用内检查更新"
+  ],
+  "publishedAt": "2026-12-25T16:00:00+08:00",
+  "downloadUrl": "https://github.com/aicoderxw/acnavicat-releases/releases/download/v0.1.0/ACNavicat_0.1.0_x64.exe",
+  "releaseUrl": "https://github.com/aicoderxw/acnavicat-releases/releases/tag/v0.1.0",
+  "size": 48074240,
+  "sha256": "9ebe41d1c3b26ef1db3cc582186192296055f0aa823388773d858696bb9abcc5",
+  "assets": [
+    {
+      "name": "ACNavicat_0.1.0_x64.exe",
+      "url": "https://github.com/aicoderxw/acnavicat-releases/releases/download/v0.1.0/ACNavicat_0.1.0_x64.exe",
+      "size": 48074240
+    }
+  ]
+}
