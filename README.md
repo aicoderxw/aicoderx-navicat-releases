@@ -4,10 +4,17 @@ ACNavicat（Windows MySQL 客户端）的**公开更新发布仓库**。源码�
 
 ## 客户端检查更新
 
-应用内「检查更新」（侧边栏 ☁ 按钮 / 设置 → 关于与更新）默认读取：
+应用内「检查更新」（侧边栏 ☁ 按钮 / 设置 → 关于与更新）默认读取本仓库的**最新 Release**（GitHub Releases API）：
+
+```
+https://api.github.com/repos/aicoderxw/acnavicat-releases/releases/latest
+```
+
+也可以在「设置 → 更新检查地址」中填写自定义更新清单 `update.json`：
 
 ```
 https://raw.githubusercontent.com/aicoderxw/acnavicat-releases/main/update.json
+https://cdn.jsdelivr.net/gh/aicoderxw/acnavicat-releases@main/update.json   （部分网络 raw 不可达时可用）
 ```
 
 ## update.json 字段
@@ -27,7 +34,7 @@ https://raw.githubusercontent.com/aicoderxw/acnavicat-releases/main/update.json
 
 1. 更新源码仓库中的版本号（`package.json`、`src-tauri/Cargo.toml`、`src-tauri/tauri.conf.json`、界面显示版本）。
 2. 构建独立可执行文件：`cargo build --release -p acnavicat --features custom-protocol`（或 `npm run tauri build` 生成安装包）。
-3. 在本仓库创建 Release，tag 为 `vX.Y.Z`，上传文件 `ACNavicat_X.Y.Z_x64.exe`（或 NSIS 安装包）。
+3. 在本仓库创建 Release，tag 为 `vX.Y.Z`，上传文件 `ACNavicat_X.Y.Z_x64.exe`（或 NSIS 安装包）；Release 说明写更新内容。
 4. 修改 `main` 分支的 `update.json`：更新 `version`、`notes`、`publishedAt`、`downloadUrl`、`releaseUrl`、`size`、`sha256`、`assets` 并提交。
 5. 已安装的客户端点击「检查更新」即可发现新版本并跳转下载。
 
