@@ -8,15 +8,15 @@
     "CSV/JSON/SQL 导出、脚本导入、查询历史、应用内检查更新"
   ],
   "publishedAt": "2026-12-25T16:05:00+08:00",
-  "downloadUrl": "https://github.com/aicoderxw/acnavicat-releases/releases/download/v0.1.0/ACNavicat_0.1.0_x64.exe",
-  "releaseUrl": "https://github.com/aicoderxw/acnavicat-releases/releases/tag/v0.1.0",
+  "downloadUrl": "https://github.com/aicoderxw/aicoderx-navicat-releases/releases/download/v0.1.0/ACNavicat_0.1.0_x64.exe",
+  "releaseUrl": "https://github.com/aicoderxw/aicoderx-navicat-releases/releases/tag/v0.1.0",
   "size": 48406528,
-  "sha256": "b335007d15e06df06691523b47af898cbd19e7798334c924b54b54fee9f57b45",
+  "sha256": "9e5a079a8834f669b308467f8424796fcd389b4b56d415685b358c47d0f34748",
   "assets": [
     {
       "name": "ACNavicat_0.1.0_x64.exe",
-      "url": "https://github.com/aicoderxw/acnavicat-releases/releases/download/v0.1.0/ACNavicat_0.1.0_x64.exe",
-      "size": 48074752
+      "url": "https://github.com/aicoderxw/aicoderx-navicat-releases/releases/download/v0.1.0/ACNavicat_0.1.0_x64.exe",
+      "size": 48406528
     }
   ]
 }
